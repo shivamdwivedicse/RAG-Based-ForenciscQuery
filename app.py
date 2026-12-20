@@ -1,3 +1,13 @@
+# ZeroGPU Spaces need at least one @spaces.GPU function to start
+try:
+    import spaces
+
+    @spaces.GPU
+    def _gpu_placeholder():
+        return 1
+except ImportError:
+    pass
+
 import os
 import uvicorn
 from rag import load_documents, build_index, save_index
