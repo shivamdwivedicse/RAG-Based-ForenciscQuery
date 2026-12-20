@@ -1,3 +1,13 @@
+---
+title: ForensicQuery
+emoji: 🔎
+colorFrom: blue
+colorTo: purple
+sdk: gradio
+sdk_version: 5.9.1
+app_file: app.py
+---
+
 # ForensicQuery
 
 ForensicQuery is a fictional case-file RAG demo. It retrieves passages from the
