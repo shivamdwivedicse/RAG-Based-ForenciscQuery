@@ -1,0 +1,14 @@
+FICTIONAL DATA FOR HACKATHON DEMO
+
+Case FQ-2026-017 | Preliminary digital and trace examination
+Examiner: Dr. Ishan Vora, fictional Central Trace Unit
+Received: 15 March 2026, 1:15 AM IST
+Items examined: evaluation-room handle swabs, door latch photographs, access-log copy, and one recovered desk workstation image
+
+The examination was conducted at the request of Inspector Devika Saran. The three reported missing prototypes, inventory IDs NX-P1-041, NX-P1-042, and NX-P1-043, were not available for direct physical or electronic examination. No claim is made here about their current location or whether data was copied from them.
+
+Two partial ridge impressions were documented on the interior side of the evaluation-room handle. One impression was too smudged for comparison. The second was also incomplete and did not meet the laboratory's threshold for an identification or exclusion. Reference prints from authorized staff were not supplied with this preliminary submission. Accordingly, no person can be associated with the impressions on the present record. The latch showed no clear fracture or tool damage in the provided photographs; this observation does not establish how the door was opened.
+
+The workstation image contained a local event record showing a successful account event for username rahul_k at 11:04 PM on 14 March 2026, followed by a failed event at 11:07 PM. The copied login export labels the 11:04 PM event suspicious_success. These records show account activity, not who was physically using the account or whether a prototype was accessed. The workstation clock was not independently synchronized during this preliminary review.
+
+The company supplied no prototype device images, endpoint telemetry, or verified inventory serials. Further comparison would require authenticated reference material and preserved source devices. Findings are preliminary, limited to materials received, and should not be treated as proof of theft or individual responsibility.

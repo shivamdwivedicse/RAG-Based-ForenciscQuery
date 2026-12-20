@@ -1,0 +1,15 @@
+FICTIONAL DATA FOR HACKATHON DEMO
+
+Case file: FQ-2026-017
+Report type: First Information Report-style incident record
+Date recorded: 15 March 2026, 12:05 AM IST
+Incident window: 14 March 2026, approximately 10:45 PM to 11:20 PM IST
+Location: Nexora Labs, fictional office and prototype workshop, 18 Kalpana Circuit, Sarayu Nagar, Lucknow
+Reporting officer: Inspector Devika Saran, Sarayu Nagar Police Outpost
+Complainant: Asha Menon, facilities and operations lead, Nexora Labs
+
+At 11:27 PM on 14 March, Asha Menon reported that three prototype laptops were missing from the secured evaluation room on the second floor of Nexora Labs. The items are described in the company inventory as units NX-P1-041, NX-P1-042, and NX-P1-043. Each is a dark-grey engineering prototype with a plain Nexora asset label; no retail serial numbers are recorded in the initial complaint. The room was last inventoried at 9:35 PM, when all three units were present.
+
+Security guard Ramesh Yadav told responding staff that he heard a service-door sound shortly before 10:55 PM and saw an unidentified person near the west corridor. The cleaner, Sunita Devi, later described seeing a person cross that corridor at about 10:49 PM. The time difference is noted for follow-up; neither account establishes the person's identity. Initial inspection found no broken exterior lock. The service-room latch appeared closed when officers arrived.
+
+The complainant provided access-control exports, camera logs, and a staff roster for preservation. No suspect is named in this initial report. The three laptops were entered as missing property, and the room and adjacent corridor were documented before company staff resumed access. This record summarizes the first response and does not determine responsibility.

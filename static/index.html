@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#070a12">
+    <meta
+      name="description"
+      content="Ask questions across fictional case evidence with cited, grounded answers."
+    >
+    <title>ForensicQuery — Evidence Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="ambient ambient-cyan" aria-hidden="true"></div>
+    <div class="ambient ambient-violet" aria-hidden="true"></div>
+    <div class="ambient ambient-blue" aria-hidden="true"></div>
+
+    <div class="app-shell">
+      <header class="hero">
+        <div class="topbar">
+          <a class="brand-mark" href="/" aria-label="ForensicQuery home">
+            <span class="brand-icon" aria-hidden="true">FQ</span>
+            <span>FORENSIC<span class="brand-light">QUERY</span></span>
+          </a>
+          <div class="system-status mode-badge" id="mode-badge" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="mode-label">Demo case FQ-2026-017</span>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <div class="fiction-badge"><span aria-hidden="true">✦</span> FICTIONAL DATA <i></i> SIMULATION</div>
+          <h1 id="hero-title">Forensic<span>Query</span></h1>
+          <p>Ask questions across case evidence. Every answer cited. <strong>Zero guessing.</strong></p>
+        </div>
+        <div class="hero-decoration" aria-hidden="true">
+          <span class="orbit orbit-one"></span>
+          <span class="orbit orbit-two"></span>
+          <span class="orbit-core"></span>
+        </div>
+      </header>
+
+      <div class="workspace">
+        <aside class="sidebar" aria-label="Case tools and history">
+          <section class="glass-card case-card tilt-card">
+            <div id="case-kicker" class="section-kicker">ACTIVE CASE</div>
+            <div class="case-title-row">
+              <div>
+                <h2 id="case-id">Case FQ-2026-017</h2>
+                <p class="case-subtitle">Prototype equipment theft</p>
+              </div>
+              <span id="case-status" class="case-status">OPEN</span>
+            </div>
+            <div class="case-divider"></div>
+            <div id="case-location" class="case-detail">
+              <span class="detail-icon" aria-hidden="true">⌖</span>
+              <span>Lucknow, Uttar Pradesh</span>
+            </div>
+            <div id="case-date" class="case-detail">
+              <span class="detail-icon" aria-hidden="true">◷</span>
+              <span>14 March 2026 · Night</span>
+            </div>
+            <div class="case-detail">
+              <span class="detail-icon" aria-hidden="true">▤</span>
+              <span><b id="total-chunks">—</b> evidence chunks indexed</span>
+            </div>
+          </section>
+
+          <section class="glass-card upload-card" aria-labelledby="upload-title">
+            <div class="section-heading upload-heading">
+              <div>
+                <div class="section-kicker">YOUR EVIDENCE</div>
+                <h2 id="upload-title">Upload your documents</h2>
+              </div>
+              <span class="upload-heading-icon" aria-hidden="true">↥</span>
+            </div>
+            <label id="upload-dropzone" class="upload-dropzone" for="upload-input" tabindex="0" role="button" aria-label="Choose or drop text and CSV documents">
+              <input id="upload-input" type="file" accept=".txt,.csv,text/plain,text/csv" multiple hidden>
+              <span class="drop-icon" aria-hidden="true">⇧</span>
+              <strong>Drop files here or <span>browse</span></strong>
+              <small>.txt or .csv · Up to 10 files · 1 MB each</small>
+            </label>
+            <ul id="upload-file-list" class="upload-file-list" aria-live="polite" hidden></ul>
+            <div id="upload-progress" class="upload-progress" role="progressbar" aria-label="Indexing uploaded documents" hidden>
+              <span></span>
+            </div>
+            <p id="upload-status" class="upload-status" role="status"></p>
+            <p class="upload-warning">Upload only synthetic or non-sensitive files. Do not upload real evidence or personal data.</p>
+            <button id="reset-demo" class="reset-button" type="button" hidden>↶ <span>Reset to demo case</span></button>
+          </section>
+
+          <section class="sidebar-section">
+            <div class="section-heading">
+              <h2>Evidence index</h2>
+              <span class="count-pill" id="file-count">—</span>
+            </div>
+            <ul class="file-list" id="file-list" aria-live="polite">
+              <li class="muted-list-item">Loading indexed files…</li>
+            </ul>
+          </section>
+
+          <section class="glass-card pipeline-card">
+            <div class="section-heading">
+              <h2>How it works</h2>
+              <span class="mini-spark" aria-hidden="true">✧</span>
+            </div>
+            <ol class="pipeline-list">
+              <li><span class="step-number">01</span><span>Retrieve</span><span class="step-desc">Relevant excerpts</span></li>
+              <li><span class="step-number">02</span><span>Ground</span><span class="step-desc">Verify the evidence</span></li>
+              <li><span class="step-number">03</span><span>Cite or abstain</span><span class="step-desc">Never guess</span></li>
+            </ol>
+          </section>
+
+          <section class="glass-card cache-card">
+            <div class="cache-copy">
+              <span class="cache-icon" aria-hidden="true">↻</span>
+              <span><strong>Answer cache</strong><small>Reuse previous answers</small></span>
+            </div>
+            <label class="switch" for="cache-toggle">
+              <input id="cache-toggle" type="checkbox" checked aria-label="Use cached answers">
+              <span class="switch-track"></span>
+            </label>
+          </section>
+
+          <section class="sidebar-section history-section">
+            <div class="section-heading">
+              <h2>Recent questions</h2>
+              <button id="clear-history" class="text-button" type="button">Clear</button>
+            </div>
+            <ul id="history-list" class="history-list">
+              <li class="muted-list-item">Your questions will appear here.</li>
+            </ul>
+          </section>
+          <div id="sidebar-message" class="sidebar-message" role="status"></div>
+        </aside>
+
+        <main class="main-content">
+          <section class="search-section" aria-labelledby="search-title">
+            <div class="search-intro">
+              <div class="section-kicker">EVIDENCE INTELLIGENCE <span class="live-pulse"></span></div>
+              <h2 id="search-title">What would you like to know?</h2>
+              <p id="search-subtitle">Ask a question about the case. Answers are grounded in the indexed record.</p>
+            </div>
+
+            <form id="question-form" class="search-card glass-card tilt-card">
+              <label class="visually-hidden" for="question-input">Question about case evidence</label>
+              <div class="search-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
+              </div>
+              <input
+                id="question-input"
+                name="question"
+                type="text"
+                maxlength="500"
+                autocomplete="off"
+                placeholder="Ask anything about the evidence…"
+                aria-describedby="search-hint"
+              >
+              <button id="mic-button" class="mic-button" type="button" aria-label="Use voice input" hidden>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"></rect><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3m-3 0h6"></path></svg>
+              </button>
+              <button id="ask-button" class="ask-button" type="submit">
+                <span>Investigate</span><span class="button-arrow" aria-hidden="true">↗</span>
+              </button>
+              <div class="search-bottom">
+                <span id="search-hint">Responses cite evidence. Unsupported questions are refused.</span>
+                <span class="keyboard-hint"><kbd>/</kbd> to focus</span>
+              </div>
+            </form>
+
+            <div id="examples-row" class="examples-row">
+              <span class="examples-label">TRY ASKING</span>
+              <div id="example-chips" class="example-chips" aria-label="Example questions">
+                <span class="muted-list-item">Loading examples…</span>
+              </div>
+            </div>
+            <p id="custom-mode-note" class="custom-mode-note" hidden>Ask anything about your documents.</p>
+          </section>
+
+          <section id="loading-state" class="loading-card glass-card" role="status" aria-live="polite" hidden>
+            <div class="radar" aria-hidden="true"><span></span><i></i><b></b></div>
+            <div class="loading-copy">
+              <strong id="loading-status">Searching documents</strong>
+              <span>Tracing your question through the evidence index</span>
+            </div>
+            <div class="loading-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          </section>
+
+          <section id="error-state" class="message-card error-card" role="alert" hidden>
+            <div class="message-symbol" aria-hidden="true">!</div>
+            <div><h2>We hit a snag</h2><p id="error-message">The evidence service could not complete that request.</p></div>
+            <button id="retry-button" class="secondary-button" type="button">Retry</button>
+          </section>
+
+          <section id="abstain-state" class="message-card abstain-card" role="status" hidden>
+            <div class="shield-icon" aria-hidden="true"><svg viewBox="0 0 32 36"><path d="M16 2 28 7v9c0 8-5 14-12 18C9 30 4 24 4 16V7l12-5Z"></path><path d="M16 10v9m0 5h.01"></path></svg></div>
+            <div class="abstain-copy">
+              <span class="section-kicker">EVIDENCE CHECK</span>
+              <h2>Insufficient evidence</h2>
+              <p>The system refused to guess. <strong>This is a feature, not a bug.</strong></p>
+              <p id="abstain-detail" class="abstain-detail"></p>
+            </div>
+          </section>
+
+          <section id="answer-card" class="answer-card glass-card" aria-live="polite" hidden>
+            <div class="answer-header">
+              <div>
+                <div class="section-kicker"><span class="answer-spark" aria-hidden="true">✦</span> GROUNDED RESPONSE</div>
+                <h2>Case analysis</h2>
+              </div>
+              <span id="confidence-badge" class="confidence-badge"></span>
+            </div>
+            <div id="answer-text" class="answer-text"></div>
+            <div class="answer-metrics">
+              <div class="similarity-copy"><span>RETRIEVAL SIMILARITY</span><strong id="similarity-value">—</strong></div>
+              <div id="similarity-track" class="similarity-track" role="meter" aria-label="Retrieval similarity" aria-valuemin="0" aria-valuemax="100">
+                <span id="similarity-fill"></span>
+              </div>
+            </div>
+            <div class="answer-actions">
+              <button id="copy-button" class="secondary-button" type="button"><span aria-hidden="true">▢</span> Copy answer</button>
+              <button id="download-button" class="secondary-button" type="button"><span aria-hidden="true">↓</span> Download report</button>
+            </div>
+          </section>
+
+          <section id="evidence-section" class="evidence-section" hidden>
+            <div class="evidence-heading">
+              <div><div class="section-kicker">RETRIEVED CONTEXT</div><h2>Evidence excerpts</h2></div>
+              <span id="evidence-count" class="count-pill"></span>
+            </div>
+            <div id="evidence-list" class="evidence-list"></div>
+          </section>
+
+          <section id="welcome-state" class="welcome-state" aria-label="About this demo">
+            <div class="welcome-line"><span></span><i></i><span></span></div>
+            <p>Every claim traces back to a source.<br><strong>Every unknown stays unknown.</strong></p>
+            <div class="welcome-tags"><span>RETRIEVAL AUGMENTED</span><span>CITATION FIRST</span><span>PRIVACY MINDED</span></div>
+          </section>
+        </main>
+      </div>
+
+      <footer class="footer">
+        <span><span class="footer-mark">FQ</span> Retrieved excerpts, not proof of wrongdoing.</span>
+        <span>All data is fictional <i></i> Demo simulation</span>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+FICTIONAL DATA FOR HACKATHON DEMO
+
+Case FQ-2026-017 | Voluntary interview transcript
+Interviewee: Rahul Kapoor, Nexora Labs engineer
+Interviewer: Inspector Devika Saran
+Location: Sarayu Nagar Police Outpost, Lucknow
+Date: 15 March 2026 | Start: 1:42 AM IST | End: 2:06 AM IST
+Present: Interviewee and interviewer only; summary typed by Inspector Saran
+
+Inspector Saran: Please state your role and whether you were at the office on the evening of 14 March.
+Rahul Kapoor: I am a platform engineer. I was at Nexora Labs for part of the evening and was working on comparison notes. I left after 10:20 PM, but I cannot give an exact minute without checking my calendar.
+
+Inspector Saran: The internal chat mentions a dispute about credit and a pending test-profile request. What was that about?
+Rahul Kapoor: I disagreed with how the prototype work was attributed. I also needed access to my own test profile. Asha told me to wait for approval. I was frustrated, but that does not mean I took anything.
+
+Inspector Saran: The login export records a suspicious successful event for rahul_k at 11:04 PM, after you say you left. Can you explain it?
+Rahul Kapoor: I do not know. That account is mine, but the workstation could have remained signed in, or the event time could be wrong. I did not make a late login intentionally. I did not give anyone my password.
+
+Inspector Saran: Did you enter the prototype evaluation room or remove any of the three laptops?
+Rahul Kapoor: No. I did not take NX-P1-041, NX-P1-042, or NX-P1-043. I had no reason to carry them.
+
+Inspector Saran: Can you identify the person seen in the corridor footage?
+Rahul Kapoor: No. I have not seen a clear image.
+
+The interviewee was told that the discussion was being recorded in a written summary and was offered an opportunity to correct the account. He requested that the access-profile issue be checked against the approval queue. No admission was made. This transcript records the interviewee's statements and does not independently verify them.

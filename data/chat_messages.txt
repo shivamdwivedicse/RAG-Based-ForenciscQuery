@@ -1,0 +1,21 @@
+FICTIONAL DATA FOR HACKATHON DEMO
+
+Case FQ-2026-017 | Exported internal chat excerpts
+Workspace: Nexora Labs engineering operations
+Date: 14 March 2026 | Times shown in IST
+Export prepared by: Asha Menon, 15 March 2026, 12:14 AM
+
+The following messages were exported from the fictional "Prototype Review" channel. The export contains short excerpts around a workplace disagreement; it is not a complete archive and does not establish that any participant took or handled equipment.
+
+8:42 PM — Meera S.: The review board moved the NX-P1 demo to Monday. Please freeze the build image until we agree on the benchmark note.
+8:45 PM — Rahul K.: I have asked twice for the test results to be credited to the platform team. The current slide makes it look like one person's work.
+8:49 PM — Asha M.: Let's keep tonight's discussion factual. We can correct the attribution before the next review.
+8:53 PM — Rahul K.: I am not signing off on a summary that leaves our group out. I will send my notes separately.
+9:02 PM — Dev P.: The three evaluation units are checked in to the second-floor room. Please do not move them before the morning inventory.
+9:11 PM — Meera S.: Understood. I will leave the room closed and send the checksum sheet to Asha.
+9:36 PM — Rahul K.: I still need access to my test profile. The profile request is pending.
+9:40 PM — Asha M.: The access request is in the queue. Do not use another person's credentials.
+10:18 PM — Rahul K.: Noted. I am still at the office finishing the comparison notes.
+10:21 PM — Meera S.: I have left the floor. The prototype room should stay sealed until the inventory.
+
+No message in this excerpt discusses removing a laptop, identifies a person entering the room, or confirms the status of the prototypes after the last inventory. The chat demonstrates a disagreement about credit and access to a test profile, but its context is incomplete. Participant display names are abbreviated in this export and have not been independently authenticated as proof of who typed each message.
